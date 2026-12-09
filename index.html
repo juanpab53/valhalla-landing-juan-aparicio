@@ -1,11 +1,217 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Valhalla</title>
+    <meta name="description"
+        content="Auditamos tu código, detectamos riesgos antes de que lleguen a producción y te ayudamos a lanzar software confiable.">
+    <link rel="stylesheet" href="css/styles.css">
 </head>
+
 <body>
-    
+    <a href="#main" class="skip-link">Saltar al contenido principal</a>
+    <header class="header">
+        <div class="container navbar">
+            <a href="#home" class="brand">Valhalla</a>
+            <nav class="navigation" aria-label="Navegación principal">
+                <button type="button" class="menu-toggle" popovertarget="nav-list" popovertargetaction="toggle"
+                    aria-label="Abrir o cerrar el menú">
+                    <img src="assets/icons/menu.png" alt="" width="24" height="24">
+                </button>
+                <!-- Menu -->
+                <ul class="mobile-navigation">
+                    <li><a href="#home">Inicio</a></li>
+                    <li><a href="#about">Sobre nosotros</a></li>
+                    <li><a href="#services">Servicios</a></li>
+                    <li><a href="#faq">Preguntas frecuentes</a></li>
+                    <li><a href="#testimonials">Testimonios</a></li>
+                    <li><a href="#pricing">Precios</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main id="home">
+        <section id="hero" class="hero" aria-label="Sección principal">
+            <div class="container">
+                <h1 id="hero-title"><span>Soluciones inteligentes para hacer crecer </span> tu negocio en
+                    línea</h1>
+                <p>Auditamos tu código, detectamos riesgos antes de que lleguen a producción y te
+                    ayudamos a lanzar software confiable.</p>
+
+                <form action="#" method="post" aria-label="Formulario de suscripción">
+                    <label for="email-hero" class="visually-hidden">Correo electrónico</label>
+                    <input type="email" name="email" id="email-hero" placeholder="tucorreo@ejemplo.com" required>
+                    <button type="submit" class="btn btn-primary">Suscribirme</button>
+                </form>
+            </div>
+        </section>
+        <section id="about" class="container" aria-label="Sección sobre nosotros">
+            <div class="content">
+                <span class="highlight">Sobre nosotros</span>
+                <h2 id="about-title">El mejor lugar para auditar tu software</h2>
+                <p>Combinamos revisiones humanas y herramientas automáticas para encontrar errores,
+                    vulnerabilidades y deuda técnica. Te entregamos un reporte claro, con prioridades y pasos
+                    concretos para corregir.</p>
+                <a href="#services" class="btn btn-secondary">Conoce más →</a>
+            </div>
+
+            <img class="about-image" src="assets/img/about.png" alt="Imagen sobre nosotros" />
+        </section>
+        <section id="services" class="container" aria-label="Sección de servicios">
+            <div class="text-services">
+                <span class="highlight">Cómo funciona</span>
+                <h2 id="services-title">Acompañamos a equipos en toda Latinoamérica</h2>
+                <p>Startups, agencias y áreas de TI confían en nosotros para mantener su software sano
+                    mientras crecen.</p>
+            </div>
+            <ul class="services-list">
+                <li>
+                    <article>
+                        <div>
+                            <img src="assets/icons/life-line.png" alt="">
+                        </div>
+                        <h3>Publicación</h3>
+                        <p>Planea, revisa y publica cada versión con controles de calidad
+                            automáticos.</p>
+                    </article>
+                </li>
+                <li>
+                    <article>
+                        <div>
+                            <img src="assets/icons/pie-chart.png" alt="">
+                        </div>
+                        <h3>Analítica</h3>
+                        <p>Mide el rendimiento de tu aplicación y recibe reportes fáciles de entender.</p>
+                    </article>
+                </li>
+                <li>
+                    <article>
+                        <div>
+                            <img src="assets/icons/command.png" alt="">
+                        </div>
+                        <h3>Acompañamiento</h3>
+                        <p>Un auditor asignado resuelve tus dudas y revisa contigo cada
+                            hallazgo.</p>
+                    </article>
+                </li>
+            </ul>
+
+        </section>
+        <section id="faq" class="container container-faq" aria-label="Sección de preguntas frecuentes">
+            <div class="container">
+                <span class="highlight">Preguntas</span>
+                <div class="faq-list">
+                    <details>
+                        <summary>
+                            ¿Cómo me registro en el servicio?
+                            <img src="assets/icons/plus.png" alt="Icono de más" aria-hidden="true" />
+                        </summary>
+                        <p>Déjanos tu correo y un asesor te contactará en menos de 24 horas.</p>
+                    </details>
+                    <details>
+                        <summary>
+                            ¿Qué debo preparar antes de empezar?
+                            <img src="assets/icons/plus.png" alt="Icono de más" aria-hidden="true" />
+                        </summary>
+                        <p>Acceso de lectura a tu repositorio y una breve descripción de tu producto.</p>
+                    </details>
+                    <details>
+                        <summary>
+                            ¿Mi empresa necesita un equipo técnico propio?
+                            <img src="assets/icons/plus.png" alt="Icono de más" aria-hidden="true" />
+                        </summary>
+                        <p>No. Nuestro reporte está pensado
+                            para que cualquier persona del negocio entienda las prioridades.</p>
+                    </details>
+                </div>
+            </div>
+            <div id="bulletin" class="bulletin" aria-label="Boletín informativo">
+                <h2 id="faq-title">¿Cómo podemos ayudarte?</h2>
+                <p>Suscríbete a nuestro boletín y recibe novedades
+                    sobre seguridad y buenas prácticas.</p>
+                <form method="post" aria-label="Formulario de boletín">
+                    <input id="email-bulletin" type="email" name="email-bulletin" placeholder="tucorreo@ejemplo.com"
+                        required>
+                    <button type="submit" class="btn">Suscribirme</button>
+                </form>
+            </div>
+        </section>
+        <section id="testimonials" class="container" aria-label="Sección de testimonios">
+            <div class="text-testimonials">
+                <span class="highlight">Testimonios</span>
+                <h2 id="testimonials-title">Lo que dicen nuestros clientes</h2>
+                <div class="carousel-controls" aria-label="Controles del carrusel">
+                    <a href="#slide-1" aria-label="Testimonio anterior">
+                        <img src="assets/icons/prev-arrow.png" alt="Flecha de testimonio anterior">
+                    </a>
+                    <a href="#slide-3" aria-label="Siguiente testimonio">
+                        <img src="assets/icons/next-arrow.png" alt="Flecha de siguiente testimonio">
+                    </a>
+                </div>
+            </div>
+            <ul class="testimonials">
+                <li id="slide-1">
+                    <figure class="opinion-card">
+                        <figcaption class="author">
+                            <img src="assets/img/amelia.png" alt="Testimonio 1">
+                            <strong>Amelia Ortiz</strong>
+                            <span>Gerente General</span>
+                        </figcaption>
+                        <blockquote>
+                            <p>"Encontraron en una semana problemas que
+                                llevábamos meses sin ver. El reporte fue clarísimo."</p>
+                        </blockquote>
+                    </figure>
+                </li>
+                <li id="slide-2">
+                    <figure class="opinion-card">
+                        <figcaption class="author">
+                            <img src="assets/img/jacobo.png" alt="Testimonio 2">
+                            <strong>Jacobo López</strong>
+                            <span>CTO</span>
+                        </figcaption>
+                        <blockquote>
+                            <p>"Su revisión nos ayudó a lanzar la nueva versión sin incidentes.
+                                Ahora auditamos cada trimestre."</p>
+                        </blockquote>
+                    </figure>
+                </li>
+                <li id="slide-3">
+                    <figure class="opinion-card">
+                        <figcaption class="author">
+                            <img src="assets/img/mariana.png" alt="Testimonio 3">
+                            <strong>Mariana Quintero</strong>
+                            <span>Líder de producto</span>
+                        </figcaption>
+                        <blockquote>
+                            <p>"Por fin un reporte técnico que todo el equipo
+                                entiende. Las prioridades quedaron claras desde el día uno."</p>
+                        </blockquote>
+                    </figure>
+                </li>
+            </ul>
+        </section>
+        <section id="pricing" class="container" aria-label="Sección de precios">
+            <!-- Espacio para el contenido de precios (pendiente) -->
+        </section>
+    </main>
+    <footer class="footer" aria-label="Sección de pie de página">
+        <div class="container">
+            <p>&copy; 2026 Valhalla. Todos los derechos reservados.</p>
+            <nav aria-label="Navegación del pie de página">
+                <ul>
+                    <li><a href="#about">Nosotros</a></li>
+                    <li><a href="#services">Servicios</a></li>
+                    <li><a href="#testimonials">Testimonios</a></li>
+                    <li><a href="#home">Volver arriba ↑</a></li>
+                </ul>
+            </nav>
+        </div>
+        <!-- "© 2026 Valhalla. Todos los derechos reservados." · Enlaces: Nosotros · Servicios ·
+Testimonios · "Volver arriba ↑ -->
+    </footer>
 </body>
+
 </html>
