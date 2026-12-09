@@ -1,0 +1,24 @@
+{
+  "name": "valhalla",
+  "version": "1.0.0",
+  "description": "Es una startup de Medellín que audita la calidad y la seguridad del software de pymes latinoamericanas.",
+  "main": "tailwind.config.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/juanpab53/Landing-Valhalla.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/juanpab53/Landing-Valhalla/issues"
+  },
+  "homepage": "https://github.com/juanpab53/Landing-Valhalla#readme",
+  "devDependencies": {
+    "tailwindcss": "^3.4.19"
+  }
+}
