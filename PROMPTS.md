@@ -15,9 +15,9 @@ Registro de los prompts enviados durante el desarrollo de la landing page Valhal
 Obtener una auditoría de la semántica y la estructura del HTML de la landing page de Valhalla (header, hero, about, services, faq, testimonials, pricing y footer) antes de aplicar estilos y JavaScript. Además, dejar iniciado este archivo como bitácora de la conversación.
 
 ### Prompt enviado
-Quiero que revises la semántica y estructura del siguiente html: [Se adjuntó el documento HTML completo de la página "Valhalla", lang="es"]  
-No solo debes revisarla, debes crear un archivo llamado PROMPTS.md, donde vamos a guardar un historial de la conversación, la cual se registrará de la siguiente manera:  
-Propósito de la sección. El prompt que te envié. Técnica aplicada (rol, contexto, tarea, restricciones, formato de salida, ejemplos). Un resumen de tu respuesta.
+>Quiero que revises la semántica y estructura del siguiente html: [Se adjuntó el documento HTML completo de la página "Valhalla", lang="es"]  
+>No solo debes revisarla, debes crear un archivo llamado PROMPTS.md, donde vamos a guardar un historial de la conversación, la cual se registrará de la siguiente manera:  
+>Propósito de la sección. El prompt que te envié. Técnica aplicada (rol, contexto, tarea, restricciones, formato de salida, ejemplos). Un resumen de tu respuesta.
 
 ### Técnica aplicada
 
@@ -51,3 +51,45 @@ Se revisó el HTML y se concluyó que la base es sólida (uso correcto de header
 - aria-label innecesario en `<footer>` y en el enlace de marca; `<small>` para el copyright; flecha "→" y "↑" dentro de aria-hidden.
 - Eyebrow "Cómo funciona" no coincide con el enlace de navegación "Servicios".
 - Mejoras opcionales: skip link, width/height y loading="lazy" en imágenes, autocomplete="email", limpiar el comentario sobrante del footer.
+
+## Entrada 2
+
+### Propósito de la sección
+ 
+Hacer que el HTML cumpla con el diseño de referencia (dos capturas: parte superior con header, hero, about y servicios; parte inferior con FAQ, boletín, testimonios y footer), manteniendo lo ya construido. Las propiedades de imágenes e íconos se dejan para el CSS.
+ 
+### Prompt enviado
+ 
+> Este es el diseño de referencia con el que el html debe cumplir, con base en lo que ya se ha hecho, ajustalo para que cumpla.
+> A las imagenes e iconos, no les cambies las propiedades desde el html, como es tema de diseño, ya se ajustara cuando se haga el css
+>
+> `[Se adjuntaron 2 imágenes del diseño]`
+ 
+### 3. Técnica aplicada
+ 
+| Elemento | ¿Aplicado? | Detalle |
+|---|---|---|
+| Rol | No | Se mantiene el rol de desarrollador frontend de entradas anteriores. |
+| Contexto | Sí | Dos imágenes del diseño y el trabajo previo de la conversación. |
+| Tarea | Sí | Ajustar el HTML para que cumpla con el diseño. |
+| Restricciones | Sí | No modificar propiedades de imágenes e íconos desde el HTML (arrastra además la restricción de no usar JS). |
+| Formato de salida | No | No se especificó (se siguió entregando el archivo `index.html`). |
+| Ejemplos | Sí (visual) | El diseño de referencia funciona como ejemplo del resultado esperado. |
+ 
+**Técnica dominante:** prompting multimodal con referencia visual y restricciones explícitas.
+
+### 4. Resumen de la respuesta
+ 
+Se comparó el HTML con las capturas y se ajustó `index.html`:
+ 
+- **Imágenes e íconos:** se eliminaron los `width`, `height` y `loading` añadidos antes; quedan solo `src`, `alt` y la clase del hook de `about`. El `alt` de la imagen de "Sobre nosotros" ahora describe lo que realmente muestra el diseño.
+- **Título del hero:** se restauró el `<span>` de la primera parte, porque el diseño la muestra con otro color que el resto.
+- **Menú:** coincide con el diseño (Inicio, Sobre nosotros, Servicios, Testimonios, Precios): se quitó "Preguntas frecuentes" y se restauró "Precios", con la sección `#pricing` (solo título, contenido pendiente).
+- **About:** el botón vuelve al texto visible "Conoce más →", con el complemento "sobre nuestros servicios" solo para lectores de pantalla.
+- **Servicios:** el eyebrow vuelve a "Cómo funciona", como en el diseño.
+- **FAQ + boletín:** el diseño los muestra en dos columnas, sin título visible para las preguntas. Quedan como dos secciones dentro de un contenedor común; el `<h2>` de la FAQ se mantiene oculto visualmente y se eliminó el eyebrow "Preguntas".
+- **Testimonios:** se restauraron las dos flechas del diseño como enlaces (`#slide-1` y `#slide-3`), sin JS, reemplazando la paginación numérica. La tarjeta muestra primero el autor y luego la cita, como en el diseño.
+- **Footer:** el diseño muestra copyright y dos enlaces ("Términos de uso" y "Política de privacidad"); se reemplazaron los enlaces anteriores (`href="#"` como marcador).
+- `styles.css` se simplificó para los controles del carrusel.
+ 
+**Decisiones a validar:** enlace de FAQ fuera del menú, enlaces del footer cambiados y textos de ejemplo de la sección de precios.
