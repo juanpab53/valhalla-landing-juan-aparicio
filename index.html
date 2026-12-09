@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Valhalla</title>
+    <title>Valhalla | Auditoría de software y revisión de código</title>
     <meta name="description"
         content="Auditamos tu código, detectamos riesgos antes de que lleguen a producción y te ayudamos a lanzar software confiable.">
     <link rel="stylesheet" href="css/styles.css">
@@ -18,7 +18,7 @@
             <nav class="navigation" aria-label="Navegación principal">
                 <button type="button" class="menu-toggle" popovertarget="nav-list" popovertargetaction="toggle"
                     aria-label="Abrir o cerrar el menú">
-                    <img src="assets/icons/menu.png" alt="" width="24" height="24">
+                    <img src="assets/icons/menu.png" alt="">
                 </button>
                 <!-- Menu -->
                 <ul class="mobile-navigation">
@@ -99,8 +99,8 @@
             </ul>
 
         </section>
-        <section id="faq" class="container container-faq" aria-label="Sección de preguntas frecuentes">
-            <div class="container">
+        <section id="faq" aria-label="Sección de preguntas frecuentes">
+            <div class="container container-faq">
                 <span class="highlight">Preguntas</span>
                 <div class="faq-list">
                     <details>
@@ -131,8 +131,9 @@
                 <h2 id="faq-title">¿Cómo podemos ayudarte?</h2>
                 <p>Suscríbete a nuestro boletín y recibe novedades
                     sobre seguridad y buenas prácticas.</p>
-                <form method="post" aria-label="Formulario de boletín">
-                    <input id="email-bulletin" type="email" name="email-bulletin" placeholder="tucorreo@ejemplo.com"
+                <form action="#" method="post" aria-label="Formulario de boletín">
+                     <label for="email-bulletin" class="visually-hidden">Correo electrónico</label>
+                    <input id="email-bulletin" type="email" name="email" placeholder="tucorreo@ejemplo.com"
                         required>
                     <button type="submit" class="btn">Suscribirme</button>
                 </form>
@@ -155,7 +156,7 @@
                 <li id="slide-1">
                     <figure class="opinion-card">
                         <figcaption class="author">
-                            <img src="assets/img/amelia.png" alt="Testimonio 1">
+                            <img src="assets/img/amelia.png" alt="Amelia Ortiz">
                             <strong>Amelia Ortiz</strong>
                             <span>Gerente General</span>
                         </figcaption>
@@ -168,7 +169,7 @@
                 <li id="slide-2">
                     <figure class="opinion-card">
                         <figcaption class="author">
-                            <img src="assets/img/jacobo.png" alt="Testimonio 2">
+                            <img src="assets/img/jacobo.png" alt="Jacobo López">
                             <strong>Jacobo López</strong>
                             <span>CTO</span>
                         </figcaption>
@@ -181,7 +182,7 @@
                 <li id="slide-3">
                     <figure class="opinion-card">
                         <figcaption class="author">
-                            <img src="assets/img/mariana.png" alt="Testimonio 3">
+                            <img src="assets/img/mariana.png" alt="Mariana Quintero">
                             <strong>Mariana Quintero</strong>
                             <span>Líder de producto</span>
                         </figcaption>
@@ -199,7 +200,7 @@
     </main>
     <footer class="footer" aria-label="Sección de pie de página">
         <div class="container">
-            <p>&copy; 2026 Valhalla. Todos los derechos reservados.</p>
+            <p>&copy; 2026 Valhalla. <small>Todos los derechos reservados.</small></p>
             <nav aria-label="Navegación del pie de página">
                 <ul>
                     <li><a href="#about">Nosotros</a></li>
