@@ -1,11 +1,375 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Valhalla | Auditoría de software y revisión de código</title>
+    <meta name="description"
+        content="Auditamos tu código, detectamos riesgos antes de que lleguen a producción y te ayudamos a lanzar software confiable.">
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Tipografia -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link href="./src/output.css" rel="stylesheet">
 </head>
+
 <body>
-    
+    <a href="#main" class="skip-link">Saltar al contenido principal</a>
+    <header class="header">
+        <div class="container navbar">
+            <a href="#home" class="brand">Valhalla</a>
+            <nav class="navigation" aria-label="Navegación principal">
+                <button type="button" class="menu-toggle" popovertarget="nav-list" popovertargetaction="toggle"
+                    aria-label="Abrir o cerrar el menú">
+                    <img src="assets/icons/menu.png" alt="">
+                </button>
+                <!-- Menu -->
+                <ul class="mobile-navigation">
+                    <li><a href="#home">Inicio</a></li>
+                    <li><a href="#about">Sobre nosotros</a></li>
+                    <li><a href="#services">Servicios</a></li>
+                    <li><a href="#faq">Preguntas frecuentes</a></li>
+                    <li><a href="#testimonials">Testimonios</a></li>
+                    <li><a href="#pricing">Precios</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main id="home">
+        <section id="hero" class="hero" aria-label="Sección principal">
+            <div class="container">
+                <h1 id="hero-title"><span>Soluciones inteligentes para hacer crecer </span> tu negocio en
+                    línea</h1>
+                <p>Auditamos tu código, detectamos riesgos antes de que lleguen a producción y te
+                    ayudamos a lanzar software confiable.</p>
+
+                <form action="#" method="post" aria-label="Formulario de suscripción">
+                    <label for="email-hero" class="visually-hidden">Correo electrónico</label>
+                    <input type="email" name="email" id="email-hero" placeholder="tucorreo@ejemplo.com" required>
+                    <button type="submit" class="btn btn-primary">Suscribirme</button>
+                </form>
+            </div>
+        </section>
+        <section id="about" class="container" aria-label="Sección sobre nosotros">
+            <div class="content">
+                <span class="highlight">Sobre nosotros</span>
+                <h2 id="about-title">El mejor lugar para auditar tu software</h2>
+                <p>Combinamos revisiones humanas y herramientas automáticas para encontrar errores,
+                    vulnerabilidades y deuda técnica. Te entregamos un reporte claro, con prioridades y pasos
+                    concretos para corregir.</p>
+                <a href="#services" class="btn btn-secondary">Conoce más →</a>
+            </div>
+
+            <img class="about-image" src="assets/img/about.png" alt="Imagen sobre nosotros" />
+        </section>
+        <section id="services" class="container" aria-label="Sección de servicios">
+            <div class="text-services">
+                <span class="highlight">Cómo funciona</span>
+                <h2 id="services-title">Acompañamos a equipos en toda Latinoamérica</h2>
+                <p>Startups, agencias y áreas de TI confían en nosotros para mantener su software sano
+                    mientras crecen.</p>
+            </div>
+            <ul class="services-list">
+                <li>
+                    <article>
+                        <div>
+                            <img src="assets/icons/life-line.png" alt="">
+                        </div>
+                        <h3>Publicación</h3>
+                        <p>Planea, revisa y publica cada versión con controles de calidad
+                            automáticos.</p>
+                    </article>
+                </li>
+                <li>
+                    <article>
+                        <div>
+                            <img src="assets/icons/pie-chart.png" alt="">
+                        </div>
+                        <h3>Analítica</h3>
+                        <p>Mide el rendimiento de tu aplicación y recibe reportes fáciles de entender.</p>
+                    </article>
+                </li>
+                <li>
+                    <article>
+                        <div>
+                            <img src="assets/icons/command.png" alt="">
+                        </div>
+                        <h3>Acompañamiento</h3>
+                        <p>Un auditor asignado resuelve tus dudas y revisa contigo cada
+                            hallazgo.</p>
+                    </article>
+                </li>
+            </ul>
+
+        </section>
+        <section id="faq" aria-label="Sección de preguntas frecuentes">
+            <div class="container container-faq">
+                <span class="highlight">Preguntas</span>
+                <div class="faq-list">
+                    <details>
+                        <summary>
+                            ¿Cómo me registro en el servicio?
+                            <img src="assets/icons/plus.png" alt="Icono de más" aria-hidden="true" />
+                        </summary>
+                        <p>Déjanos tu correo y un asesor te contactará en menos de 24 horas.</p>
+                    </details>
+                    <details>
+                        <summary>
+                            ¿Qué debo preparar antes de empezar?
+                            <img src="assets/icons/plus.png" alt="Icono de más" aria-hidden="true" />
+                        </summary>
+                        <p>Acceso de lectura a tu repositorio y una breve descripción de tu producto.</p>
+                    </details>
+                    <details>
+                        <summary>
+                            ¿Mi empresa necesita un equipo técnico propio?
+                            <img src="assets/icons/plus.png" alt="Icono de más" aria-hidden="true" />
+                        </summary>
+                        <p>No. Nuestro reporte está pensado
+                            para que cualquier persona del negocio entienda las prioridades.</p>
+                    </details>
+                </div>
+            </div>
+            <div id="bulletin" class="bulletin" aria-label="Boletín informativo">
+                <h2 id="faq-title">¿Cómo podemos ayudarte?</h2>
+                <p>Suscríbete a nuestro boletín y recibe novedades
+                    sobre seguridad y buenas prácticas.</p>
+                <form action="#" method="post" aria-label="Formulario de boletín">
+                    <label for="email-bulletin" class="visually-hidden">Correo electrónico</label>
+                    <input id="email-bulletin" type="email" name="email" placeholder="tucorreo@ejemplo.com" required>
+                    <button type="submit" class="btn">Suscribirme</button>
+                </form>
+            </div>
+        </section>
+        <section id="testimonials" class="container" aria-label="Sección de testimonios">
+            <div class="text-testimonials">
+                <span class="highlight">Testimonios</span>
+                <h2 id="testimonials-title">Lo que dicen nuestros clientes</h2>
+                <div class="carousel-controls" aria-label="Controles del carrusel">
+                    <a href="#slide-1" aria-label="Testimonio anterior">
+                        <img src="assets/icons/prev-arrow.png" alt="Flecha de testimonio anterior">
+                    </a>
+                    <a href="#slide-3" aria-label="Siguiente testimonio">
+                        <img src="assets/icons/next-arrow.png" alt="Flecha de siguiente testimonio">
+                    </a>
+                </div>
+            </div>
+            <ul class="testimonials">
+                <li id="slide-1">
+                    <figure class="opinion-card">
+                        <figcaption class="author">
+                            <img src="assets/img/amelia.png" alt="Amelia Ortiz">
+                            <strong>Amelia Ortiz</strong>
+                            <span>Gerente General</span>
+                        </figcaption>
+                        <blockquote>
+                            <p>"Encontraron en una semana problemas que
+                                llevábamos meses sin ver. El reporte fue clarísimo."</p>
+                        </blockquote>
+                    </figure>
+                </li>
+                <li id="slide-2">
+                    <figure class="opinion-card">
+                        <figcaption class="author">
+                            <img src="assets/img/jacobo.png" alt="Jacobo López">
+                            <strong>Jacobo López</strong>
+                            <span>CTO</span>
+                        </figcaption>
+                        <blockquote>
+                            <p>"Su revisión nos ayudó a lanzar la nueva versión sin incidentes.
+                                Ahora auditamos cada trimestre."</p>
+                        </blockquote>
+                    </figure>
+                </li>
+                <li id="slide-3">
+                    <figure class="opinion-card">
+                        <figcaption class="author">
+                            <img src="assets/img/mariana.png" alt="Mariana Quintero">
+                            <strong>Mariana Quintero</strong>
+                            <span>Líder de producto</span>
+                        </figcaption>
+                        <blockquote>
+                            <p>"Por fin un reporte técnico que todo el equipo
+                                entiende. Las prioridades quedaron claras desde el día uno."</p>
+                        </blockquote>
+                    </figure>
+                </li>
+            </ul>
+        </section>
+        <section id="pricing" class="mx-auto max-w-6xl px-4 py-20 sm:px-6 lg:px-8 lg:py-28" aria-label="Sección de precios">
+            <div class="mx-auto max-w-2xl text-center">
+                <span class="inline-block rounded-pill bg-surface px-4 py-1.5 text-xs font-semibold tracking-wide text-accent">
+                    Planes y precios
+                </span>
+                <h2 id="pricing-title" class="mt-4 text-3xl font-bold tracking-tight text-white sm:text-4xl lg:text-[42px] lg:leading-tight">
+                    Planes transparentes para auditar tu código
+                </h2>
+                <p class="mt-4 text-base leading-relaxed text-muted">
+                    Elige una auditoría puntual antes de un lanzamiento importante o un acompañamiento continuo para mantener tu software libre de riesgos.
+                </p>
+            </div>
+
+            <div class="mt-14 grid grid-cols-1 gap-8 lg:grid-cols-3 lg:items-stretch">
+                <!-- Plan 1: Esencial -->
+                <article class="flex flex-col justify-between rounded-card border border-white/10 bg-surface p-7 sm:p-8">
+                    <div>
+                        <div class="flex items-center justify-between gap-2">
+                            <h3 class="text-xl font-semibold text-white">Auditoría Esencial</h3>
+                            <span class="rounded-pill bg-bg/70 px-3 py-1 text-xs font-medium text-muted">
+                                1 repositorio
+                            </span>
+                        </div>
+                        <p class="mt-3 text-sm leading-relaxed text-muted">
+                            Ideal para startups o MVPs que necesitan validar seguridad, calidad y deuda técnica antes de salir a producción.
+                        </p>
+
+                        <div class="mt-6 flex items-baseline gap-2 border-y border-white/10 py-6">
+                            <span class="text-4xl font-bold tracking-tight text-white">$490</span>
+                            <span class="text-sm text-muted">USD / pago único</span>
+                        </div>
+
+                        <ul class="mt-6 space-y-3.5 text-sm text-white/90" aria-label="Características del plan Auditoría Esencial">
+                            <li class="flex items-start gap-3">
+                                <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-pill bg-accent/15 text-xs font-bold text-accent" aria-hidden="true">✓</span>
+                                <span>Análisis estático y revisión manual de código crítico</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-pill bg-accent/15 text-xs font-bold text-accent" aria-hidden="true">✓</span>
+                                <span>Detección de vulnerabilidades y dependencias desactualizadas</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-pill bg-accent/15 text-xs font-bold text-accent" aria-hidden="true">✓</span>
+                                <span>Reporte ejecutivo y técnico priorizado en 5 días hábiles</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-pill bg-accent/15 text-xs font-bold text-accent" aria-hidden="true">✓</span>
+                                <span>Sesión de entrega de 45 min con tu equipo</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="mt-8 pt-2">
+                        <a href="#bulletin"
+                            class="block w-full rounded-pill border border-white/15 bg-bg px-6 py-3.5 text-center text-sm font-semibold text-white transition hover:border-accent hover:text-accent">
+                            Solicitar auditoría
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Plan 2: Destacado (Estilo lima de referencia en tarjeta destacada) -->
+                <article class="relative flex flex-col justify-between rounded-card bg-accent p-7 text-onAccent shadow-xl shadow-accent/10 sm:p-8 lg:-my-2">
+                    <div>
+                        <div class="flex items-center justify-between gap-2">
+                            <h3 class="text-xl font-bold text-onAccent">Crecimiento Continuo</h3>
+                            <span class="rounded-pill bg-onAccent px-3 py-1 text-xs font-semibold text-accent">
+                                Más elegido
+                            </span>
+                        </div>
+                        <p class="mt-3 text-sm leading-relaxed text-onAccent/80">
+                            Pensado para equipos en expansión que publican con frecuencia y quieren prevenir incidentes en cada release.
+                        </p>
+
+                        <div class="mt-6 flex items-baseline gap-2 border-y border-onAccent/15 py-6">
+                            <span class="text-4xl font-bold tracking-tight text-onAccent">$1,150</span>
+                            <span class="text-sm font-medium text-onAccent/75">USD / mes</span>
+                        </div>
+
+                        <ul class="mt-6 space-y-3.5 text-sm font-medium text-onAccent" aria-label="Características del plan Crecimiento Continuo">
+                            <li class="flex items-start gap-3">
+                                <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-pill bg-onAccent text-xs font-bold text-accent" aria-hidden="true">✓</span>
+                                <span>Hasta 4 repositorios con revisiones mensuales de código</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-pill bg-onAccent text-xs font-bold text-accent" aria-hidden="true">✓</span>
+                                <span>Auditoría de rendimiento, consultas y cuellos de botella</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-pill bg-onAccent text-xs font-bold text-accent" aria-hidden="true">✓</span>
+                                <span>Acompañamiento directo con un auditor senior asignado</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-pill bg-onAccent text-xs font-bold text-accent" aria-hidden="true">✓</span>
+                                <span>Revisión de pull requests clave antes de desplegar</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="mt-8 pt-2">
+                        <a href="#bulletin"
+                            class="block w-full rounded-pill bg-onAccent px-6 py-3.5 text-center text-sm font-semibold text-white transition hover:bg-surface">
+                            Empezar ahora
+                        </a>
+                    </div>
+                </article>
+
+                <!-- Plan 3: Enterprise -->
+                <article class="flex flex-col justify-between rounded-card border border-white/10 bg-surface p-7 sm:p-8">
+                    <div>
+                        <div class="flex items-center justify-between gap-2">
+                            <h3 class="text-xl font-semibold text-white">Enterprise & TI</h3>
+                            <span class="rounded-pill bg-bg/70 px-3 py-1 text-xs font-medium text-muted">
+                                A medida
+                            </span>
+                        </div>
+                        <p class="mt-3 text-sm leading-relaxed text-muted">
+                            Para organizaciones, agencias o áreas de TI con arquitecturas distribuidas, cumplimiento y múltiples equipos.
+                        </p>
+
+                        <div class="mt-6 flex items-baseline gap-2 border-y border-white/10 py-6">
+                            <span class="text-4xl font-bold tracking-tight text-white">A medida</span>
+                            <span class="text-sm text-muted">según alcance</span>
+                        </div>
+
+                        <ul class="mt-6 space-y-3.5 text-sm text-white/90" aria-label="Características del plan Enterprise y TI">
+                            <li class="flex items-start gap-3">
+                                <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-pill bg-accent/15 text-xs font-bold text-accent" aria-hidden="true">✓</span>
+                                <span>Auditoría integral de arquitectura, microservicios y APIs</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-pill bg-accent/15 text-xs font-bold text-accent" aria-hidden="true">✓</span>
+                                <span>Plan de remediación por sprints y validación post-corrección</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-pill bg-accent/15 text-xs font-bold text-accent" aria-hidden="true">✓</span>
+                                <span>SLA prioritario y canal dedicado para líderes técnicos</span>
+                            </li>
+                            <li class="flex items-start gap-3">
+                                <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-pill bg-accent/15 text-xs font-bold text-accent" aria-hidden="true">✓</span>
+                                <span>Facturación adaptada a tu empresa en Latinoamérica</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="mt-8 pt-2">
+                        <a href="#bulletin"
+                            class="block w-full rounded-pill border border-white/15 bg-bg px-6 py-3.5 text-center text-sm font-semibold text-white transition hover:border-accent hover:text-accent">
+                            Hablar con un especialista
+                        </a>
+                    </div>
+                </article>
+            </div>
+        </section>
+    </main>
+    <footer class="footer" aria-label="Sección de pie de página">
+        <div class="container">
+            <p>&copy; 2026 Valhalla. <small>Todos los derechos reservados.</small></p>
+            <nav aria-label="Navegación del pie de página">
+                <ul>
+                    <li><a href="#about">Nosotros</a></li>
+                    <li><a href="#services">Servicios</a></li>
+                    <li><a href="#testimonials">Testimonios</a></li>
+                    <li><a href="#home">Volver arriba ↑</a></li>
+                </ul>
+            </nav>
+        </div>
+        <!-- "© 2026 Valhalla. Todos los derechos reservados." · Enlaces: Nosotros · Servicios ·
+Testimonios · "Volver arriba ↑ -->
+    </footer>
 </body>
+
 </html>
