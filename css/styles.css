@@ -19,8 +19,10 @@
     --radius-card: 1.5rem;
 
     --container-max: 80rem;
+    --container-px: 1rem;
     --border-subtle: 1px solid var(--color-on-accent);
     --section-space: 3.5rem;
+    --transition-base: 200ms ease;
 }
 
 /*  ===========================
