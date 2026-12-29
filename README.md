@@ -11,10 +11,9 @@ El proyecto presenta los servicios de auditoría de código, análisis de rendim
 ## Tecnologías utilizadas
 
 | Tecnología | Uso |
-|---|---|
+| --- | --- |
 | HTML5 | Estructura y semántica del contenido. |
 | CSS3 | Estilos, distribución y adaptación responsive. |
-| Tailwind CSS 3 | Utilidades para construir y personalizar la interfaz. |
 | Google Fonts – Inter | Tipografía del proyecto. |
 | GitHub Pages | Publicación y alojamiento del sitio web. |
 
@@ -23,7 +22,7 @@ El proyecto presenta los servicios de auditoría de código, análisis de rendim
 El diseño utiliza una paleta oscura con acentos en verde lima, buscando transmitir modernidad, tecnología y confianza.
 
 | Color | Código | Uso |
-|---|---|---|
+| --- | --- | --- |
 | Fondo | `#0D121C` | Fondo principal. |
 | Superficie | `#1C2333` | Tarjetas y componentes. |
 | Footer | `#1E293B` | Pie de página. |
@@ -33,7 +32,7 @@ El diseño utiliza una paleta oscura con acentos en verde lima, buscando transmi
 
 La tipografía principal es **Inter**, acompañada de bordes redondeados y componentes visuales que mantienen la consistencia de la interfaz.
 
-##  Estructura del proyecto
+## Estructura del proyecto
 
 ```text
 valhalla-landing-juan-aparicio/
@@ -48,26 +47,26 @@ valhalla-landing-juan-aparicio/
 ├── css/
 │   └── styles.css
 │
-├── src/
-│   └── output.css
+├── docs/
+│   ├── baseline-audit.md
+│   ├── git-workflow.md
+│   └── audit/
+│       └── before/
 │
 ├── .gitignore
 ├── PROMPTS.md
 ├── index.html
-├── package.json
-├── package-lock.json
-└── tailwind.config.js
+├── package.json 
+└── package-lock.json
 ```
 
 - **assets/:** recursos gráficos, imágenes e íconos.
 - **css/:** hoja de estilos personalizada.
-- **src/:** archivos relacionados con los estilos de Tailwind CSS.
 - **index.html:** estructura principal de la landing page.
-- **tailwind.config.js:** configuración de Tailwind CSS y personalización del tema.
 - **PROMPTS.md:** registro de los prompts utilizados durante el desarrollo y de las decisiones tomadas.
 - **.github/workflows/:** configuración de automatizaciones de GitHub Actions.
 
-## ⚙️ Instalación y ejecución local
+## Instalación y ejecución local
 
 ### 1. Clonar el repositorio
 
@@ -105,7 +104,6 @@ También puedes abrir directamente el archivo `index.html` en el navegador.
 
 ## Autor
 
-**Juan Pablo Aparicio**
-
+- **Juan Pablo Aparicio**
 - GitHub: [@juanpab53](https://github.com/juanpab53)
 - Repositorio: [valhalla-landing-juan-aparicio](https://github.com/juanpab53/valhalla-landing-juan-aparicio)
