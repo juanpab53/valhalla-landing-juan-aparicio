@@ -22,7 +22,10 @@
     --container-px: 1rem;
     --border-subtle: 1px solid var(--color-on-accent);
     --section-space: 3.5rem;
+    --gutter: 1rem;
+    --card-padding: 1.25rem;
     --transition-base: 200ms ease;
+    --ease: var(--transition-base);
 }
 
 /*  ===========================
